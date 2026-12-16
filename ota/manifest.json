@@ -1,0 +1,20 @@
+{
+  "version": "1.3.16",
+  "buildId": "1.3.16-cc04c3fd",
+  "fingerprint": "cc04c3fd",
+  "releasedAt": "2026-12-16T09:33:26.278Z",
+  "notes": "Sửa & nâng cấp Sao lưu / Phục hồi dữ liệu JSON (Lưu trực tiếp trên TV, Tải/Nhập file .json & Truyền file qua Wi-Fi ĐT/PC) (v1.3.16)",
+  "hasBundle": true,
+  "fileHashes": {
+    "index.html": "43a1da9b",
+    "css/style.css": "f11a321d",
+    "js/ota.js": "c20e2145",
+    "js/storage.js": "3b64e362",
+    "js/remote.js": "0f0b0c43",
+    "js/resolver.js": "3780c631",
+    "js/google-auth.js": "3836393d",
+    "js/player.js": "ceeadf0c",
+    "js/app.js": "ee61c973",
+    "service/proxy-service.js": "c306addf"
+  }
+}
