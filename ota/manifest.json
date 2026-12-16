@@ -1,0 +1,20 @@
+{
+  "version": "1.3.7",
+  "buildId": "1.3.7-7c0aa9ea",
+  "fingerprint": "7c0aa9ea",
+  "releasedAt": "2026-12-16T03:08:04.984Z",
+  "notes": "feat(ota): add public OTA release distribution pipeline for TV-Movie-Browser-OTA (v1.3.7)",
+  "hasBundle": true,
+  "fileHashes": {
+    "index.html": "8ec62392",
+    "css/style.css": "d6766eed",
+    "js/ota.js": "9304621d",
+    "js/storage.js": "3b28d2ef",
+    "js/remote.js": "ea459f0e",
+    "js/resolver.js": "3780c631",
+    "js/google-auth.js": "3836393d",
+    "js/player.js": "2860488f",
+    "js/app.js": "9e1bfc88",
+    "service/proxy-service.js": "afd7a872"
+  }
+}
