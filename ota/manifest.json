@@ -1,0 +1,20 @@
+{
+  "version": "1.3.15",
+  "buildId": "1.3.15-97b56782",
+  "fingerprint": "97b56782",
+  "releasedAt": "2026-12-16T09:15:42.529Z",
+  "notes": "Tối ưu mượt 60fps giao diện Liquid Glass, triệt tiêu độ trễ di chuyển D-Pad trên TV Samsung (v1.3.15)",
+  "hasBundle": true,
+  "fileHashes": {
+    "index.html": "43a1da9b",
+    "css/style.css": "603a3813",
+    "js/ota.js": "963e7df8",
+    "js/storage.js": "d690aaa4",
+    "js/remote.js": "851bc155",
+    "js/resolver.js": "3780c631",
+    "js/google-auth.js": "3836393d",
+    "js/player.js": "ceeadf0c",
+    "js/app.js": "ff2f7515",
+    "service/proxy-service.js": "afd7a872"
+  }
+}
