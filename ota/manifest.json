@@ -1,0 +1,20 @@
+{
+  "version": "1.3.19",
+  "buildId": "1.3.19-b72de7cd",
+  "fingerprint": "b72de7cd",
+  "releasedAt": "2026-12-18T10:23:56.547Z",
+  "notes": "Thêm cặp phím màu Xanh dương / Xanh lá chuyển chương đối xứng & sửa lỗi thanh tiến độ phim kẹt ở ~33% (v1.3.19)",
+  "hasBundle": true,
+  "fileHashes": {
+    "index.html": "2c49e9e1",
+    "css/style.css": "0c1083f7",
+    "js/ota.js": "0de2bb74",
+    "js/storage.js": "30c9cf0d",
+    "js/remote.js": "fc497904",
+    "js/resolver.js": "853b05f2",
+    "js/google-auth.js": "3836393d",
+    "js/player.js": "8a8a2802",
+    "js/app.js": "b9c33c5a",
+    "service/proxy-service.js": "78996271"
+  }
+}
