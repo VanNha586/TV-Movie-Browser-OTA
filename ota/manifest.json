@@ -1,0 +1,20 @@
+{
+  "version": "1.3.21",
+  "buildId": "1.3.21-fd508776",
+  "fingerprint": "fd508776",
+  "releasedAt": "2026-12-22T02:51:01.248Z",
+  "notes": "perf(stream): add lightweight keep-alive, fast retry, abort cleanup & anti-stall recovery for weak TVs",
+  "hasBundle": true,
+  "fileHashes": {
+    "index.html": "2c49e9e1",
+    "css/style.css": "0c1083f7",
+    "js/ota.js": "ffb0e453",
+    "js/storage.js": "720bb5a8",
+    "js/remote.js": "fc497904",
+    "js/resolver.js": "43dd510c",
+    "js/google-auth.js": "3836393d",
+    "js/player.js": "75981d42",
+    "js/app.js": "11001959",
+    "service/proxy-service.js": "6768e495"
+  }
+}
