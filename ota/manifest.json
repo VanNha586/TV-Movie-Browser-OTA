@@ -1,0 +1,20 @@
+{
+  "version": "1.3.24",
+  "buildId": "1.3.24-b9287e2f",
+  "fingerprint": "b9287e2f",
+  "releasedAt": "2026-12-22T04:00:01.607Z",
+  "notes": "fix(player): add AVPlay HTTPS-to-HTTP fallback for Tizen TLS CA errors & silence offline ProxyService OTA spam",
+  "hasBundle": true,
+  "fileHashes": {
+    "index.html": "07aecd51",
+    "css/style.css": "90039004",
+    "js/ota.js": "467bf335",
+    "js/storage.js": "e8e85fe1",
+    "js/remote.js": "fc497904",
+    "js/resolver.js": "f6ced4e3",
+    "js/google-auth.js": "3836393d",
+    "js/player.js": "0f821099",
+    "js/app.js": "b3e6b223",
+    "service/proxy-service.js": "83ecfb84"
+  }
+}
